@@ -1,0 +1,128 @@
+   0.146181700s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="grpc-tutorial"}: cargo::core::compiler::fingerprint: fingerprint error for grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)/Check { test: false }/TargetInner { name: "grpc-tutorial", doc: true, ..: with_path("C:\\Users\\Khayru\\Documents\\AdPro\\grpc-tutorial\\src\\main.rs", Edition2021) }
+   0.146237100s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="grpc-tutorial"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\.fingerprint\grpc-tutorial-3ae8c9b696ff4c03\bin-grpc-tutorial`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.153235100s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\Khayru\\Documents\\AdPro\\grpc-tutorial\\build.rs", Edition2021) }
+   0.153254200s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\.fingerprint\grpc-tutorial-ba5f615bebc197f1\run-build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.153444600s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint error for grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)/Build/TargetInner { ..: custom_build_target("build-script-build", "C:\\Users\\Khayru\\Documents\\AdPro\\grpc-tutorial\\build.rs", Edition2021) }
+   0.153456300s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="build-script-build"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\.fingerprint\grpc-tutorial-1ebcdf648210b011\build-script-build-script-build`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_filter_source_repo
+  12: git_filter_source_repo
+  13: git_libgit2_prerelease
+  14: <unknown>
+  15: <unknown>
+  16: <unknown>
+  17: <unknown>
+  18: git_midx_writer_dump
+  19: git_filter_source_repo
+  20: git_midx_writer_dump
+  21: BaseThreadInitThunk
+  22: RtlUserThreadStart
+   0.173212000s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="grpc-tutorial"}: cargo::core::compiler::fingerprint: fingerprint error for grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)/Check { test: true }/TargetInner { name: "grpc-tutorial", doc: true, ..: with_path("C:\\Users\\Khayru\\Documents\\AdPro\\grpc-tutorial\\src\\main.rs", Edition2021) }
+   0.173238900s  INFO prepare_target{force=false package_id=grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial) target="grpc-tutorial"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\.fingerprint\grpc-tutorial-a76f5b9f26a15644\test-bin-grpc-tutorial`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   Compiling grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)
+error: failed to run custom build command for `grpc-tutorial v0.1.0 (C:\Users\Khayru\Documents\AdPro\grpc-tutorial)`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\build\grpc-tutorial-1ebcdf648210b011\build-script-build` (exit code: 1)
+  --- stdout
+  cargo:rerun-if-changed=proto/service.proto
+  cargo:rerun-if-changed=proto
+
+  --- stderr
+  Error: Custom { kind: NotFound, error: "Could not find `protoc`. If `protoc` is installed, try setting the `PROTOC` environment variable to the path of the `protoc` binary. Try installing `protobuf-compiler` or `protobuf` using your package manager. It is also available at https://github.com/protocolbuffers/protobuf/releases  For more information: https://docs.rs/prost-build/#sourcing-protoc" }

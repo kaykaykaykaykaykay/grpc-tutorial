@@ -1,0 +1,15 @@
+C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\deps\prost_build-8e3ce24218dbf4d6.d: C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\lib.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ast.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\code_generator.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\extern_paths.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ident.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\message_graph.rs
+
+C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\deps\libprost_build-8e3ce24218dbf4d6.rlib: C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\lib.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ast.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\code_generator.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\extern_paths.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ident.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\message_graph.rs
+
+C:\Users\Khayru\Documents\AdPro\grpc-tutorial\target\debug\deps\libprost_build-8e3ce24218dbf4d6.rmeta: C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\lib.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ast.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\code_generator.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\extern_paths.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ident.rs C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\message_graph.rs
+
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\lib.rs:
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ast.rs:
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\code_generator.rs:
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\extern_paths.rs:
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\ident.rs:
+C:\Users\Khayru\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\prost-build-0.7.0\src\message_graph.rs:
+
+# env-dep:PROTOC=C:\\Users\\Khayru\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\prost-build-0.7.0\\third-party\\protobuf\\protoc-win32.exe
+# env-dep:PROTOC_INCLUDE=C:\\Users\\Khayru\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\prost-build-0.7.0\\third-party\\protobuf\\include
