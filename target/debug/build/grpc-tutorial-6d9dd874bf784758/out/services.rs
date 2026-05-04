@@ -242,11 +242,11 @@ pub mod transaction_service_client {
             self.inner = self.inner.max_encoding_message_size(limit);
             self
         }
-        pub async fn get_transaction_status(
+        pub async fn get_transaction_history(
             &mut self,
             request: impl tonic::IntoRequest<super::TransactionRequest>,
         ) -> std::result::Result<
-            tonic::Response<super::TransactionResponse>,
+            tonic::Response<tonic::codec::Streaming<super::TransactionResponse>>,
             tonic::Status,
         > {
             self.inner
@@ -259,17 +259,17 @@ pub mod transaction_service_client {
                 })?;
             let codec = tonic::codec::ProstCodec::default();
             let path = http::uri::PathAndQuery::from_static(
-                "/services.TransactionService/GetTransactionStatus",
+                "/services.TransactionService/GetTransactionHistory",
             );
             let mut req = request.into_request();
             req.extensions_mut()
                 .insert(
                     GrpcMethod::new(
                         "services.TransactionService",
-                        "GetTransactionStatus",
+                        "GetTransactionHistory",
                     ),
                 );
-            self.inner.unary(req, path, codec).await
+            self.inner.server_streaming(req, path, codec).await
         }
     }
 }
@@ -582,11 +582,17 @@ pub mod transaction_service_server {
     /// Generated trait containing gRPC methods that should be implemented for use with TransactionServiceServer.
     #[async_trait]
     pub trait TransactionService: std::marker::Send + std::marker::Sync + 'static {
-        async fn get_transaction_status(
+        /// Server streaming response type for the GetTransactionHistory method.
+        type GetTransactionHistoryStream: tonic::codegen::tokio_stream::Stream<
+                Item = std::result::Result<super::TransactionResponse, tonic::Status>,
+            >
+            + std::marker::Send
+            + 'static;
+        async fn get_transaction_history(
             &self,
             request: tonic::Request<super::TransactionRequest>,
         ) -> std::result::Result<
-            tonic::Response<super::TransactionResponse>,
+            tonic::Response<Self::GetTransactionHistoryStream>,
             tonic::Status,
         >;
     }
@@ -666,16 +672,17 @@ pub mod transaction_service_server {
         }
         fn call(&mut self, req: http::Request<B>) -> Self::Future {
             match req.uri().path() {
-                "/services.TransactionService/GetTransactionStatus" => {
+                "/services.TransactionService/GetTransactionHistory" => {
                     #[allow(non_camel_case_types)]
-                    struct GetTransactionStatusSvc<T: TransactionService>(pub Arc<T>);
+                    struct GetTransactionHistorySvc<T: TransactionService>(pub Arc<T>);
                     impl<
                         T: TransactionService,
-                    > tonic::server::UnaryService<super::TransactionRequest>
-                    for GetTransactionStatusSvc<T> {
+                    > tonic::server::ServerStreamingService<super::TransactionRequest>
+                    for GetTransactionHistorySvc<T> {
                         type Response = super::TransactionResponse;
+                        type ResponseStream = T::GetTransactionHistoryStream;
                         type Future = BoxFuture<
-                            tonic::Response<Self::Response>,
+                            tonic::Response<Self::ResponseStream>,
                             tonic::Status,
                         >;
                         fn call(
@@ -684,7 +691,7 @@ pub mod transaction_service_server {
                         ) -> Self::Future {
                             let inner = Arc::clone(&self.0);
                             let fut = async move {
-                                <T as TransactionService>::get_transaction_status(
+                                <T as TransactionService>::get_transaction_history(
                                         &inner,
                                         request,
                                     )
@@ -699,7 +706,7 @@ pub mod transaction_service_server {
                     let max_encoding_message_size = self.max_encoding_message_size;
                     let inner = self.inner.clone();
                     let fut = async move {
-                        let method = GetTransactionStatusSvc(inner);
+                        let method = GetTransactionHistorySvc(inner);
                         let codec = tonic::codec::ProstCodec::default();
                         let mut grpc = tonic::server::Grpc::new(codec)
                             .apply_compression_config(
@@ -710,7 +717,7 @@ pub mod transaction_service_server {
                                 max_decoding_message_size,
                                 max_encoding_message_size,
                             );
-                        let res = grpc.unary(method, req).await;
+                        let res = grpc.server_streaming(method, req).await;
                         Ok(res)
                     };
                     Box::pin(fut)
